@@ -9,7 +9,13 @@ export default {
   getApp: 'Įdiekite programėlę:',
   appStore: 'App Store: netrukus',
   googlePlay: 'Google Play: netrukus',
-  installThenOpen: 'Įdiekite programėlę ir atidarykite šią nuorodą dar kartą.',
+  openInApp: 'Atidarykite šią nuorodą programėlėje SKINIOO.',
+  signInFirst: 'Jei programėlė pirmiausia paprašys prisijungti, ši nuoroda atsidarys iš karto po to.',
+  noAppYet:
+    'Dar neturite programėlės? Įdiekite ją, tada grįžkite į šį puslapį ir paspauskite mygtuką.',
+  insideAnotherApp:
+    'Programėlė neatsidaro? Jei šį puslapį matote „Instagram“ ar kitoje programėlėje, per trijų taškų meniu atidarykite puslapį naršyklėje ir ten paspauskite mygtuką.',
+  openApp: 'Atidaryti programėlę',
   openLinkOnPhone: 'Atidarykite šią nuorodą telefone.',
   copyLink: 'Kopijuoti nuorodą',
   linkCopied: 'Nuoroda nukopijuota.',

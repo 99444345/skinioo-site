@@ -34,10 +34,20 @@ export function linkKind(path) {
   return 'other';
 }
 
+/** The app's own link for a link's path: the same path behind the app's scheme (app.json), or null. */
+export function appLink(path) {
+  return linkKind(path) === 'link' ? `skinioo://${path}` : null;
+}
+
 /** The language: Lithuanian for a browser that prefers it, otherwise English. */
 export function languageOf(preferred) {
   const first = (preferred ?? []).find((tag) => /^(lt|en)(?:[-_]|$)/i.test(tag));
   return first && first.toLowerCase().startsWith('lt') ? 'lt' : 'en';
+}
+
+/** The store that a phone installs from, with its name. */
+export function ownStore(userAgent) {
+  return /Android/i.test(userAgent) ? ['googlePlay', 'Google Play'] : ['appStore', 'App Store'];
 }
 
 /** A phone or a tablet, where the app can be installed. */
@@ -66,6 +76,12 @@ function reveal(selector) {
   for (const element of document.querySelectorAll(selector)) element.hidden = false;
 }
 
+/** The way into the app from a link's page: its button opens `link`, its badge names the store. */
+function showWayIn(link) {
+  document.querySelector('[data-open-app]').setAttribute('href', link);
+  document.querySelector('[data-own-store]').dataset.text = ownStore(navigator.userAgent)[0];
+}
+
 function start() {
   let language = languageOf(navigator.languages);
   for (const button of document.querySelectorAll('[data-language]')) {
@@ -79,6 +95,7 @@ function start() {
   if (document.body.dataset.page === 'fallback') {
     const kind = linkKind(location.pathname);
     reveal(`[data-when="${kind}"]`);
+    if (phone && kind === 'link') showWayIn(appLink(location.pathname));
     const copy = document.querySelector('[data-copy]');
     const status = document.querySelector('[data-copy-status]');
     copy?.addEventListener('click', async () => {

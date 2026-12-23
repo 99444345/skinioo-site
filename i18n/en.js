@@ -10,7 +10,12 @@ export default {
   getApp: 'Get the app:',
   appStore: 'App Store: coming soon',
   googlePlay: 'Google Play: coming soon',
-  installThenOpen: 'Install the app, then open this link again.',
+  openInApp: 'Open this link in the SKINIOO app.',
+  signInFirst: 'If the app asks you to sign in first, this link opens right after.',
+  noAppYet: 'No app yet? Install it, then come back to this page and press the button.',
+  insideAnotherApp:
+    'The app does not open? If you see this page inside Instagram or another app, open the page in your browser from the menu with three dots, then press the button there.',
+  openApp: 'Open the app',
   openLinkOnPhone: 'Open this link on your phone.',
   copyLink: 'Copy link',
   linkCopied: 'Link copied.',

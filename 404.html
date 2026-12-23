@@ -30,21 +30,21 @@
         <p lang="lt">Atidarykite šią nuorodą telefone, kuriame įdiegta programėlė SKINIOO.</p>
       </noscript>
       <section data-when="link" hidden>
-        <h1 data-on="phone" data-text="installThenOpen" hidden>
-          Install the app, then open this link again.
-        </h1>
-        <ul class="badges" data-on="phone" hidden>
-          <li>
-            <span class="badge" aria-disabled="true" data-text="appStore"
-              >App Store: coming soon</span
-            >
-          </li>
-          <li>
-            <span class="badge" aria-disabled="true" data-text="googlePlay"
-              >Google Play: coming soon</span
-            >
-          </li>
-        </ul>
+        <h1 data-on="phone" data-text="openInApp" hidden>Open this link in the SKINIOO app.</h1>
+        <p data-on="phone" hidden>
+          <a class="button" data-open-app href="skinioo:///" data-text="openApp">Open the app</a>
+        </p>
+        <p data-on="phone" data-text="signInFirst" hidden>
+          If the app asks you to sign in first, this link opens right after.
+        </p>
+        <p data-on="phone" data-text="noAppYet" hidden>
+          No app yet? Install it, then come back to this page and press the button.
+        </p>
+        <p data-on="phone" hidden><a class="badge" data-own-store></a></p>
+        <p data-on="phone" data-text="insideAnotherApp" hidden>
+          The app does not open? If you see this page inside Instagram or another app, open the page
+          in your browser from the menu with three dots, then press the button there.
+        </p>
         <h1 data-on="computer" data-text="openLinkOnPhone" hidden>Open this link on your phone.</h1>
         <p data-on="computer" hidden>
           <button type="button" data-copy data-text="copyLink">Copy link</button>

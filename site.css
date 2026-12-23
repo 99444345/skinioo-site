@@ -31,6 +31,8 @@ body {
     'Segoe UI',
     Roboto,
     sans-serif;
+  /* At twice the text size a long word or an address breaks, never runs off the side. */
+  overflow-wrap: break-word;
 }
 
 header,
@@ -90,6 +92,18 @@ button[aria-pressed='true'],
 button[data-copy] {
   color: var(--surface);
   background: var(--accent);
+}
+
+/* A link that opens the app, drawn as the site's filled button (lane 24h). */
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  color: var(--surface);
+  background: var(--accent);
+  text-decoration: none;
 }
 
 .languages {
